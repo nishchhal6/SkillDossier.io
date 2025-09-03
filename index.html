@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SkillDossier.io - Connect with mentors and accelerate your career growth through personalized guidance and skill development." />
+    <meta name="keywords" content="mentorship, career growth, skill development, professional development, learning platform" />
+    <meta name="author" content="SkillDossier.io" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://skilldossier.io/" />
+    <meta property="og:title" content="SkillDossier.io - Career Growth & Mentorship Platform" />
+    <meta property="og:description" content="Connect with industry experts and accelerate your career through personalized mentorship and skill development." />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://skilldossier.io/" />
+    <meta property="twitter:title" content="SkillDossier.io - Career Growth & Mentorship Platform" />
+    <meta property="twitter:description" content="Connect with industry experts and accelerate your career through personalized mentorship and skill development." />
+    
+    <title>SkillDossier.io - Career Growth & Mentorship Platform</title>
+    
+    <!-- Preload critical fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+      /* Critical CSS for loading states */
+      body {
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #0f172a;
+        color: white;
+      }
+      
+      .loading {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        background: #0f172a;
+      }
+      
+      .loading::after {
+        content: '';
+        width: 40px;
+        height: 40px;
+        border: 3px solid #3b82f6;
+        border-top: 3px solid transparent;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+      
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="loading" aria-label="Loading SkillDossier.io"></div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
