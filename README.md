@@ -5,6 +5,7 @@ A modern, responsive mentorship platform connecting learners with industry exper
 ## 🚀 Features
 
 ### Core Functionality
+
 - **Dashboard Overview**: Welcome screen with featured mentors and skill development courses
 - **Mentor Profiles**: Detailed profiles with ratings, experience, and skills
 - **Search & Discovery**: Find mentors by name, skills, or company
@@ -12,12 +13,14 @@ A modern, responsive mentorship platform connecting learners with industry exper
 - **Progress Tracking**: Personal learning journey and achievements
 
 ### User Experience
+
 - **Theme Switching**: Seamless dark/light mode toggle
 - **Smooth Animations**: Powered by Framer Motion for delightful interactions
 - **Responsive Design**: Optimized for desktop, tablet, and mobile devices
 - **Accessibility**: ARIA labels, keyboard navigation, and screen reader support
 
 ### Technical Features
+
 - **TypeScript**: Full type safety throughout the application
 - **Modern React**: Hooks-based architecture with context for state management
 - **Tailwind CSS**: Utility-first styling with custom design system
@@ -27,16 +30,19 @@ A modern, responsive mentorship platform connecting learners with industry exper
 ## 📱 Screenshots
 
 ### Dashboard
-![Dashboard](https://images.pexels.com/photos/3184298/pexels-photo-3184298.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&dpr=2)
-*Main dashboard with skill development courses and featured mentors*
+
+![Dashboard](./public/Screenshot%202025-09-03%20182228.png)
+_Main dashboard with skill development courses and featured mentors_
 
 ### Mentors Page
-![Mentors Page](https://images.pexels.com/photos/3184306/pexels-photo-3184306.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&dpr=2)
-*Browse and search through mentor profiles*
+
+![Mentors Page](./public/Screenshot%202025-09-03%20182244.png)
+_Browse and search through mentor profiles_
 
 ### Mentor Profile
-![Mentor Profile](https://images.pexels.com/photos/3184311/pexels-photo-3184311.jpeg?auto=compress&cs=tinysrgb&w=800&h=400&dpr=2)
-*Detailed mentor profile with experience and skills*
+
+![Mentor Profile](./public/Screenshot%202025-09-03%20182312.png)
+_Detailed mentor profile with experience and skills_
 
 ## 🛠️ Technology Stack
 
@@ -50,23 +56,27 @@ A modern, responsive mentorship platform connecting learners with industry exper
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Node.js 16+ 
+
+- Node.js 16+
 - npm or yarn
 
 ### Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone <repository-url>
    cd skilldossier-platform
    ```
 
 2. **Install dependencies**
+
    ```bash
    npm install
    ```
 
 3. **Start the development server**
+
    ```bash
    npm run dev
    ```
@@ -86,6 +96,7 @@ A modern, responsive mentorship platform connecting learners with industry exper
 ## 🎨 Design System
 
 ### Colors
+
 - **Primary**: Blue (#3B82F6)
 - **Secondary**: Purple (#8B5CF6)
 - **Success**: Green (#10B981)
@@ -94,12 +105,14 @@ A modern, responsive mentorship platform connecting learners with industry exper
 - **Dark Theme**: Slate (900-50)
 
 ### Typography
+
 - **Font Family**: System fonts (Inter fallback)
 - **Headings**: 600-800 font weight
 - **Body**: 400-500 font weight
 - **Line Height**: 1.5 (body), 1.2 (headings)
 
 ### Spacing
+
 - **Base Unit**: 4px (0.25rem)
 - **Scale**: 4px, 8px, 12px, 16px, 20px, 24px, 32px, 40px, 48px
 
@@ -115,11 +128,13 @@ A modern, responsive mentorship platform connecting learners with industry exper
 ## 📱 Responsive Design
 
 ### Breakpoints
+
 - **Mobile**: < 768px
-- **Tablet**: 768px - 1024px  
+- **Tablet**: 768px - 1024px
 - **Desktop**: > 1024px
 
 ### Mobile Features
+
 - Collapsible navigation
 - Touch-optimized interactions
 - Optimized typography scaling
@@ -135,7 +150,7 @@ export const apiService = {
   getMentors: () => Promise<Mentor[]>,
   getMentorById: (id: string) => Promise<Mentor>,
   getCourses: () => Promise<Course[]>,
-  searchMentors: (query: string) => Promise<Mentor[]>
+  searchMentors: (query: string) => Promise<Mentor[]>,
 };
 ```
 
@@ -170,6 +185,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Support
 
 For support and questions:
+
 - Create an issue in the repository
 - Email: support@skilldossier.io
 - Documentation: [docs.skilldossier.io](https://docs.skilldossier.io)
